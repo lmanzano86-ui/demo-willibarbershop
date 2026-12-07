@@ -162,14 +162,6 @@ window.MODULO_TEMAS = {
   #barberos { scroll-margin-top:131px; }
   @media (max-width:480px) { #barberos { scroll-margin-top:115px; } }
   .mate .fig img { max-height:100%; max-width:100%; width:auto; height:auto; display:block; filter:drop-shadow(0 10px 13px rgba(0,0,0,.55)); transition:transform .3s ease, filter .3s ease; }
-  /* JC: su foto trae un encuadre más abierto — a igual ranura su cabeza rendía 48px contra
-     ~56px de media del grupo (medido en másteres y en la escena). Se escala SOLO su figura
-     ×1.17 anclada a la línea del suelo (la base no se mueve; crece hacia arriba): en la
-     escena cerrada manda el ancho de ranura (max-width), con su tarjeta abierta manda el
-     alto de su .fig. */
-  .mate[data-k="jc"] .fig img { max-width:117%; }
-  #barberos.abierta .mate[data-k="jc"].armada .fig { height:calc(min(47vw, 262px) * 1.17); }
-  @media (max-width:480px) { #barberos.abierta .mate[data-k="jc"].armada .fig { height:calc(min(56vw, 205px) * 1.17); } }
   /* Beane: su encuadre rinde más bajo — su figura medía 234px contra ~283px de media del
      grupo (Willi/JC/Andy) en la escena cerrada, a 640 y a 390. Se escala SOLO su figura
      ×1.21 anclada a la línea del suelo (la base no se mueve; crece hacia arriba), con el
@@ -427,14 +419,6 @@ window.MODULO_TEMAS = {
         <span class="fig"><img src="imgs/barbero-willi.webp" alt="Willi, barbero de Willi Barbershop" data-es-alt="Willi, barbero de Willi Barbershop" data-en-alt="Willi, barber at Willi Barbershop" width="411" height="780" loading="lazy" decoding="async"></span>
         <span class="nm">Willi</span>
         <span class="rt" data-es="★ 5.0 · 191 reseñas" data-en="★ 5.0 · 191 reviews">★ 5.0 · 191 reseñas</span>
-      </a>
-    </div>
-    <div class="mate" data-k="jc">
-      <a class="tcard" data-k="jc" href="https://jcrealbarber56.booksy.com/a/" target="_blank" rel="noopener" aria-label="Tarjeta de JC — reservar en su Booksy" data-es-aria="Tarjeta de JC — reservar en su Booksy" data-en-aria="JC's card — book on his Booksy" aria-hidden="true" tabindex="-1"><span class="tinfo"><img class="dbloq" src="imgs/diseno-jc-bloque.webp" data-es-src="imgs/diseno-jc-bloque.webp" data-en-src="imgs/diseno-jc-bloque-en.webp" alt="JC Barber — emblema y especialidad, diseño oficial" data-es-alt="JC Barber — emblema y especialidad, diseño oficial" data-en-alt="JC Barber — emblem and specialty, official design" width="423" height="527" decoding="async"><span class="dcwrap"><span class="dtrab" data-es="Sus trabajos" data-en="His work">Sus trabajos</span><span class="dcortes"><img src="imgs/cortes-jc-1.webp" alt="Trabajo de JC: corte con línea, vista frontal" data-es-alt="Trabajo de JC: corte con línea, vista frontal" data-en-alt="JC's work: haircut with line-up, front view" width="300" height="464" decoding="async"><img src="imgs/cortes-jc-2.webp" alt="Trabajo de JC: fade con diseño lateral" data-es-alt="Trabajo de JC: fade con diseño lateral" data-en-alt="JC's work: fade with side design" width="300" height="369" decoding="async"></span></span><img class="dfran" src="imgs/diseno-jc-franja.webp" data-es-src="imgs/diseno-jc-franja.webp" data-en-src="imgs/diseno-jc-franja-en.webp" alt="Servicios: corte de cabello, fade profesional, diseños personalizados, trato profesional" data-es-alt="Servicios: corte de cabello, fade profesional, diseños personalizados, trato profesional" data-en-alt="Services: haircut, professional fade, custom designs, professional service" width="700" height="81" decoding="async"><span class="trate" data-es="★ 5.0 · 12 reseñas" data-en="★ 5.0 · 12 reviews">★ 5.0 · 12 reseñas</span><img class="dres" src="imgs/diseno-jc-reserva.webp" data-es-src="imgs/diseno-jc-reserva.webp" data-en-src="imgs/diseno-jc-reserva-en.webp" alt="Reserva tu cita — Booksy" data-es-alt="Reserva tu cita — Booksy" data-en-alt="Book your appointment — Booksy" width="640" height="82" decoding="async"></span></a>
-      <a class="figlink" href="https://jcrealbarber56.booksy.com/a/" target="_blank" rel="noopener" aria-label="JC — reservar en su Booksy" data-es-aria="JC — reservar en su Booksy" data-en-aria="JC — book on his Booksy">
-        <span class="fig"><img src="imgs/barbero-jc.webp" alt="JC, barbero de Willi Barbershop" data-es-alt="JC, barbero de Willi Barbershop" data-en-alt="JC, barber at Willi Barbershop" width="484" height="780" loading="lazy" decoding="async"></span>
-        <span class="nm">JC</span>
-        <span class="rt" data-es="★ 5.0 · 12 reseñas" data-en="★ 5.0 · 12 reviews">★ 5.0 · 12 reseñas</span>
       </a>
     </div>
     <div class="mate" data-k="andy">
